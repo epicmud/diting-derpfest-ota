@@ -1,12 +1,15 @@
 [
   {
-    "datetime": 1795558020,
+    "datetime": 1795549784,
     "files": [
       {
         "filename": "DerpFest-v17-20261124-22-07-diting-Official-Stable.zip",
         "sha256": "c0ccd88defdb7710eb106f051cd8acc4eeee84b7583e64f44c074f2490ce551e",
         "size": 3430458087,
-        "url": "https://drive.usercontent.google.com/download?id=1gMxsB9SawvRdo9sWNyOEUYQUSCgipaRG&export=download&confirm=t"
+        "url": "https://drive.usercontent.google.com/download?id=1gMxsB9SawvRdo9sWNyOEUYQUSCgipaRG&export=download&confirm=t",
+        "ota_property_files": "payload_metadata.bin:4589:230368,payload.bin:4589:3430449956,payload_properties.txt:3430454603:156,apex_info.pb:2237:1448,care_map.pb:3732:810,metadata:69:685,metadata.pb:822:1367                        ",
+        "os_patch_level": "2026-11-01",
+        "os_sdk_level": 37
       }
     ],
     "type": "nightly",
